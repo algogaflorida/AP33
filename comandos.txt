@@ -4,4 +4,5 @@ Ejercicio 1:
     3. grep -B 2 -A 6 "EDIFICIO D" consumos.txt >> file1.txt
 
 Ejercicio 2: 
-    
+    1. grep -wA 5 "100" file1.txt >> a.txt
+    2. grep -wA 5 "40" file1.txt >> d.txt
