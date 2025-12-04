@@ -1,0 +1,7 @@
+Ejercicio 1:
+    1. grep -A 6 -B 1 "SEMANAS" consumos.txt >> file1.txt
+    2. grep -B 2 -A 6 "EDIFICIO A" consumos.txt >> file1.txt
+    3. grep -B 2 -A 6 "EDIFICIO D" consumos.txt >> file1.txt
+
+Ejercicio 2: 
+    
